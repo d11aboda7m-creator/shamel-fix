@@ -4,7 +4,7 @@ import { Route, Routes } from 'react-router'
 export default function App() {
   return (
     <Routes>
-      <Route path="*" element={<h1>SHAMEL FIX</h1>} />
+      <Route path="*" element={<h1>شامل فيكس</h1>} />
     </Routes>
   )
 }
